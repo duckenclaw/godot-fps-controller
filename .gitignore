@@ -8,3 +8,8 @@ data_*/
 # OS / editor cruft
 .DS_Store
 *.tmp
+
+# Local files
+CLAUDE.md
+.claude/
+.idea/

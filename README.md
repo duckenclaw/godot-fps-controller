@@ -1,3 +1,11 @@
+<!-- brand:top -->
+![FPS Controller: Run, slide, wallrun, swing.](.github/banner.png)
+
+![Godot 4](https://img.shields.io/badge/Godot-4-009b4c?labelColor=2e2e2e&logo=godotengine&logoColor=white) ![language GDScript](https://img.shields.io/badge/language-GDScript-009b4c?labelColor=2e2e2e) ![license MIT](https://img.shields.io/badge/license-MIT-009b4c?labelColor=2e2e2e)
+
+**[Portfolio](https://sen.duckenclaw.eu/portfolio/fps-character-controller-demo)**
+<!-- /brand:top -->
+
 # FPS Controller (`fps_controller`)
 
 First-person character controller: movement states, camera (bob/tilt/FOV/shake), hands viewmodel, grab controller, projectile, props and gameplay UI.
@@ -33,3 +41,11 @@ Semantic versioning via git tags (`v1.0.0`). The Asset Library entry tracks tags
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- brand:end -->
+---
+
+<a href="https://sen.duckenclaw.eu"><img src=".github/duckclaw-icon.png" width="40" alt="DuckenClaw"></a>
+
+Made by [DuckenClaw](https://sen.duckenclaw.eu), game developer and designer. More projects in my [portfolio](https://sen.duckenclaw.eu/portfolio).
+<!-- /brand:end -->
